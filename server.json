@@ -1,0 +1,26 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.coodersio/gmapsscraper",
+  "title": "GMapsScraper",
+  "description": "Google Maps business data: search businesses, whole cities, Place IDs and website emails.",
+  "websiteUrl": "https://gmapsscraper.app/mcp-server/",
+  "repository": {
+    "url": "https://github.com/coodersio/gmapsscraper-mcp",
+    "source": "github"
+  },
+  "version": "1.0.0",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://gmapsscraper.app/mcp",
+      "headers": [
+        {
+          "name": "Authorization",
+          "description": "Bearer followed by your GMapsScraper API key (use \"Bearer demo\" for sample data)",
+          "isRequired": true,
+          "isSecret": true
+        }
+      ]
+    }
+  ]
+}
