@@ -1,6 +1,6 @@
 {
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
-  "name": "io.github.coodersio/gmapsscraper",
+  "name": "app.gmapsscraper/google-maps",
   "title": "GMapsScraper",
   "description": "Google Maps business data: search businesses, whole cities, Place IDs and website emails.",
   "websiteUrl": "https://gmapsscraper.app/mcp-server/",
